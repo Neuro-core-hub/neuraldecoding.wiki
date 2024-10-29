@@ -6,5 +6,5 @@ Welcome to the neural_decoding wiki!
 
 STYLE GUIDE:
 - modules: lowercase no underscores
-- classes: CamelCase
+- classes: UpperCamelCase
 - functions: underscores
