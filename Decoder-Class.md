@@ -2,8 +2,6 @@
 
 Decoder class for converting offline or online neural data into behavioural data using methods provided.
 
----
-
 ## Classes
 
 ### `Decoder`
@@ -17,7 +15,7 @@ Abstract base class for decoders. This class provides the common interface and f
 **Parameters:**
 - **cfg** : dict
 
-    Configuration dictionary with the following structure, typically parsed by config_parser [TODO: LINK]:
+    Configuration dictionary with the following structure, typically parsed by [config parser](https://github.com/Neuro-core-hub/neuraldecoding/wiki/Config-Usage#neuraldecodingutilsparse_verify_config):
     ```python
     decoder_struct = {'model': {'name': str, 
                                  'parameters': DictConfig, 
