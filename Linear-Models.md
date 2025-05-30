@@ -200,3 +200,145 @@ Reset initialization state estimate and covariance.
 
 - **Pt** : ndarray, optional
     Initial error covariance matrix.
+
+## Regression(LinearModel)
+
+```python
+class Regression(LinearModel)
+```
+
+Base class for regression models using scikit-learn implementations.
+
+**Parameters:**
+- **params** : dict
+
+    Model parameters.
+
+**Attributes:**
+- **model** : sklearn model
+
+    Underlying scikit-learn model instance
+
+### Methods
+
+#### `__init__(params={})`
+
+Initialize the regression model.
+
+**Parameters:**
+- **params** : dict
+
+    Model parameters.
+
+#### `__call__(data, is_torch=False)`
+
+Make predictions using the model.
+
+**Parameters:**
+- **data** : Any
+
+    Input data for prediction.
+- **is_torch** : bool
+
+    Whether to return torch tensor.
+
+**Returns:**
+- **Any**
+
+    Model predictions.
+
+#### `train_step(input_data)`
+
+Train the model using scikit-learn fit method.
+
+**Parameters:**
+- **input_data** : Any
+
+    Training data (X, y).
+
+#### `forward(data, is_torch=False)`
+
+Forward pass through the model.
+
+**Parameters:**
+- **data** : Any
+
+    Input data.
+- **is_torch** : bool
+
+    Whether to return torch tensor.
+
+**Returns:**
+- **Any**
+
+    Model predictions.
+
+#### `save_model(filepath)`
+
+Save model to file using pickle.
+
+**Parameters:**
+- **filepath** : str
+
+    Path to save the model.
+
+#### `load_model(filepath)`
+
+Load model from file using pickle.
+
+**Parameters:**
+- **filepath** : str
+
+    Path to load the model from.
+
+---
+
+## LinearRegression(Regression)
+
+```python
+class LinearRegression(Regression)
+```
+
+Linear regression model using scikit-learn LinearRegression.
+
+**Parameters:**
+- **params** : dict
+
+    Parameters passed to sklearn LinearRegression.
+
+### Methods
+
+#### `__init__(params={})`
+
+Initialize the linear regression model.
+
+**Parameters:**
+- **params** : dict
+
+    Parameters for sklearn LinearRegression.
+
+---
+
+## RidgeRegression(Regression)
+
+```python
+class RidgeRegression(Regression)
+```
+
+Ridge regression model using scikit-learn Ridge.
+
+**Parameters:**
+- **params** : dict
+
+    Parameters passed to sklearn Ridge.
+
+### Methods
+
+#### `__init__(params={})`
+
+Initialize the ridge regression model.
+
+**Parameters:**
+- **params** : dict
+
+    Parameters for sklearn Ridge.
