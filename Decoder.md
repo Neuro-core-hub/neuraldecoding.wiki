@@ -1,4 +1,5 @@
-neuraldecoding.decoder
+# neuraldecoding.decoder
+
 ## Registry
 
 ### Available Models
@@ -6,15 +7,12 @@ neuraldecoding.decoder
 The following models are registered and available for use:
 
 **Linear Models:**
-- `"KalmanFilter"` : Kalman filter for sequential decoding
-- `"LinearRegression"` : Standard linear regression
-- `"RidgeRegression"` : Ridge regression with L2 regularization
+- `"KalmanFilter"` : Kalman filter
+- `"LinearRegression"` : Linear regression
+- `"RidgeRegression"` : Ridge regression
 
 **Neural Network Models:**
 - `"LSTM"` : Long Short-Term Memory recurrent neural network
-
-**Stabilization Methods:**
-- `"LatentSpaceAlignment"` : Latent space alignment for domain adaptation *(currently disabled)*
 
 ## Main Decoder Class
 
