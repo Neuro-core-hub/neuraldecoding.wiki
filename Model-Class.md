@@ -4,7 +4,7 @@ Base class for neural decoding models.
 
 ---
 
-## `Model`
+## Model
 
 ```python
 class Model(ABC)
