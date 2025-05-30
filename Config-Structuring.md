@@ -6,7 +6,7 @@ Neuraldecoding uses a hierarchical configuration system using hydra with YAML fi
 
 ## Directory Structure
 
-The structure is similar to this. Each config starts in the experiment_name folder (the folder that feeds into config parser [TODO: Link]). N.B. submodules can be removed as experiment choice, e.g. you can delete dataset and trainer and keep decoder to just decode data.
+The structure is similar to this. Each config starts in the experiment_name folder (the folder that feeds into [config parser](https://github.com/Neuro-core-hub/neuraldecoding/wiki/Config-Usage#neuraldecodingutilsparse_verify_config)). N.B. submodules can be removed as experiment choice, e.g. you can delete dataset and trainer and keep decoder to just decode data.
 
 ```
 configs/
