@@ -201,6 +201,8 @@ Reset initialization state estimate and covariance.
 - **Pt** : ndarray, optional
     Initial error covariance matrix.
 
+---
+
 ## Regression(LinearModel)
 
 ```python
