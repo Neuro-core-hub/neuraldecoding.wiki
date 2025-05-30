@@ -14,6 +14,10 @@ The following models are registered and available for use:
 **Neural Network Models:**
 - `"LSTM"` : Long Short-Term Memory recurrent neural network
 
+## Examples
+
+For examples, see files in [decoder-dev branch](https://github.com/Neuro-core-hub/neuraldecoding/tree/decoder-dev/examples/decoder)
+
 ## Main Decoder Class
 
 See [main decoder class](https://github.com/Neuro-core-hub/neuraldecoding/wiki/Decoder-Class)
