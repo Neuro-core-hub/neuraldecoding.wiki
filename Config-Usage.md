@@ -27,6 +27,7 @@ Take in a config dict, validates the config, and return the content of a specifi
 #### Returns
 
 **dict**
+
     The config for the specified section in the config file.
 
 #### Raises
