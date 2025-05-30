@@ -16,23 +16,24 @@ Take in a config dict, validates the config, and return the content of a specifi
 
 #### Parameters
 
-**config** : DictConfig
+- **config** : DictConfig
 
     Config dictionary loaded from Hydra's compose function.
 
-**section_name** : str
+- **section_name** : str
 
     The section name to extract from the config file. Supported values are 'decoder' and 'trainer'.
 
 #### Returns
 
-**dict**
+- **dict**
 
     The config for the specified section in the config file.
 
 #### Raises
 
-**ValueError**
+- **ValueError**
+
     If the specified section is not found in the config file, if the section has invalid structure, or if an unsupported section name is provided.
 ## Loading Configuration Files
 
