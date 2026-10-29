@@ -1,0 +1,1 @@
+once trained, model predictions, and other neural data, can be analyzed and stuff
