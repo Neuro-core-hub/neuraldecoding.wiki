@@ -6,3 +6,6 @@ The repo (should be) organized according to the main functionality it provides:
 2. [[Preprocessing]]
 3. [[Models and Training]]
 4. [[Analysis]]
+
+Miscellaneous things:
+- Stabilization, unfinished but meant to be for adding alignment of neural data over time.
