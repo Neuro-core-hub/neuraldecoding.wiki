@@ -4,5 +4,5 @@ The repo (should be) organized according to the main functionality it provides:
 
 1. [[Datasets]]
 2. [[Preprocessing]]
-3. [[Models + Training]]
+3. [[Models and Training]]
 4. [[Analysis]]
